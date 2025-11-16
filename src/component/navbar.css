@@ -1,0 +1,40 @@
+#header{
+    display: flex;
+    padding-right: 30px;
+    width: 100%;
+    position: relative;
+
+height: 100vh;
+    
+    }
+    
+ 
+
+
+    
+.list{
+    display: flex;
+    justify-content:flex-end;
+    gap: 20px;
+    padding-top: 20px;
+    
+   list-style: none;
+    width: 100%;
+    position: relative;
+    font-size: 13px;
+}
+li a{
+    
+    text-decoration: none;
+
+
+
+}
+.logo{
+    display: flex;
+    padding-top: 10px;
+    padding-left: 80px;
+    font-size: 25px;
+
+    width: 100%;
+}

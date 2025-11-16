@@ -1,0 +1,127 @@
+body {
+  background-color: #fff;
+  color: #333;
+  
+}
+
+.section-4 {
+  display: flex;
+  
+  
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 50px;
+  width: 90%;
+  height: 100vh;
+  position: relative;
+  
+  gap: 80px;
+  
+}
+
+
+
+.illus img {
+display: flex;
+width: 500px;
+
+height: 400px;
+position: absolute;
+right:50px;
+top : 100px;
+  
+  
+}
+
+.content h1 {
+  font-size: 30px;
+  font-weight: 20px;
+  color: #000;
+  width: 300px;
+  margin-bottom: 15px;
+}
+
+.content p {
+    display: flex;
+    font-size: 15px;
+  color: #777;
+  line-height: 1.6;
+  max-width: 300px;
+  align-items: end;
+}
+
+.testimonial {
+  display: flex;
+  margin-top: 40px;
+
+  
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  width: 400px;
+  height: 100px;
+}
+
+
+
+
+#testimonial-content-1  {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  background-color: #000;
+  justify-content: center;
+
+
+}
+
+.testimonial-image img {
+  display: flex;
+position: sticky;
+border: 1px solid white;
+width: 60px;
+height: 60px;
+
+border-radius: 50%;
+top :350px;
+
+
+
+}
+
+ .part {
+    display: flex;
+    align-items: center;
+    
+    flex-direction: column;
+   
+    
+  
+  
+
+  
+  
+}
+
+.testimonial-profile h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.testimonial-profile p {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.testimonial-txt {
+    display: flex;
+    flex-direction: column;
+  font-style: italic;
+  font-size: 10px;
+  color: #666;
+  align-items: center;
+justify-content: center;
+
+  margin-top: 10px;
+}

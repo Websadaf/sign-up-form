@@ -1,0 +1,64 @@
+.picture img{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 90%;
+}
+
+
+.para{
+     display: flex;
+    position: absolute;
+    top: 170px;
+    font-size: 16px;
+    padding: 80px;
+    width: 60%; 
+    color:  rgb(108, 117, 125); 
+}
+
+.head b{
+    display: flex;
+    position: absolute;
+    top: 70px;
+    font-size: 35px;
+    padding: 80px;
+    width: 50%;
+    color: #000;
+}
+.btn{
+    display: flex;
+    position: absolute;
+    top: 350px;
+    padding-left: 80px;
+}
+.btn button{
+    display: flex;
+    padding: 10px;
+    height: 30px;
+    width: 130px;
+    align-items: center;
+    justify-content: center;
+    
+    background: #4285f4;
+  border-color: #4285f4;
+  color: #fff;
+    border-radius: 18px;
+}
+#hero{
+    display: flex;
+    /* background-color: aqua;? */
+    
+}
+.pic{
+    display: flex;
+    background-color: aqua;
+    
+    
+
+}
+.pic h1{
+    display: flex;
+    background-color: #000;
+    
+
+}

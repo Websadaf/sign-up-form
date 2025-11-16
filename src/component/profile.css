@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+  
+
+
+}
+#body{
+    display: flex;
+    
+    width: 60%;
+     font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    position: relative;
+    
+
+}
+.profile-container{
+    position: absolute;
+    top: 15px;
+    right: 0px;
+    display: flex;
+    flex-direction: column;
+   
+ background: #f5f7fb;
+ margin: 0;
+
+ align-items: center;
+ padding: 10px;
+ border-radius: 10px;
+ border: 1px solid rgb(245, 240, 240);
+ box-shadow: 5px 5px 5px 5px rgb(223, 220, 220);
+ width: 70%;
+ gap: 50px;
+
+}
+
+
+
+
+
+   
+.profile-header{
+    display: flex;
+    align-items:center ;
+    justify-content: space-between;
+    width: 70%;
+    font-size: 20px;
+}
+.profile-header img{
+    display: flex;
+    align-items:center ;
+    justify-content: space-between;
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+}
+.profile-Stats{
+  display: flex;
+  justify-content: space-between;
+  width: 75%;
+ 
+    
+}
+.profile-Stats h2{
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    height: 80px;
+    width: 140px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+span{
+    font-size: 20px;
+}
